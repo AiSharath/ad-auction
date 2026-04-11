@@ -44,12 +44,12 @@ class PriorityQueue {
         right < this.size() &&
         this.heap[left].bidAmount < this.heap[right].bidAmount
       ) {
-        maxChild = right; // ✅ just pick index
+        maxChild = right;
       }
 
       if (this.heap[maxChild].bidAmount > this.heap[i].bidAmount) {
         this.swap(i, maxChild);
-        i = maxChild; // ✅ move down after swap
+        i = maxChild; 
       } else {
         break;
       }
