@@ -1,0 +1,10 @@
+.list-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    color:white;
+}
+
+.list{
+    list-style:none;
+}

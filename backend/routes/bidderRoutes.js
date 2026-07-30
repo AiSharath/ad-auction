@@ -1,7 +1,7 @@
 const express=require("express")
 const router=express.Router()
 
-const{ registerBidder,deleteBidder,updateBidder}=require("../controllers/bidderRoutes.js")
+const{ registerBidder,deleteBidder,updateBidder}=require("../controllers/bidderController.js")
 
 
 router.post("/register",registerBidder)
