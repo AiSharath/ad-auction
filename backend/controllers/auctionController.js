@@ -15,6 +15,7 @@ const registerAuction=async (req,res,next)=>{
     }
 }
 
+
 const deleteAuction=async (req,res,next)=>{
     try{
         const {id}=req.params;

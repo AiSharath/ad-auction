@@ -1,49 +1,27 @@
-import {useEffect,useState} from "react"
-import "./bidderList.css"
+import { useEffect, useState } from "react";
+import "./bidderList.css";
 
-function bidderList(){
-    const [bidders,setBidders]=useState([]);
+function BidderList() {
+    const [bidders, setBidders] = useState([]);
 
+    useEffect(() => {
+        fetch("http://localhost:5000/api/bidders/all")
+            .then((res) => res.json())
+            .then((data) => setBidders(data))
+            .catch((error) => console.log(error));
+    }, []);
 
-    // useEffect(()=>{
-    //     fetch("https://localhost:5000/api/bidders/")
-    //     .then(()=>)
-    //     .then(()=>)
-    //     .catch(()=>)
-    // })
-
-    return(
-        <>
-            <div className="list-container">
-                <ul className="list">
-                    <li>
-                        <p>
-                            Bidder Name1
-                            Bid Amount1
-                        </p>
+    return (
+        <div className="list-container">
+            <ul className="list">
+                {bidders.map((bidder) => (
+                    <li key={bidder._id}>
+                        <p>{bidder.name}</p>
                     </li>
-                    <li>
-                        <p>
-                            Bidder Name2
-                            Bid Amount2
-                        </p>
-                    </li>
-                    <li>
-                        <p>
-                            Bidder Name3
-                            Bid Amount3
-                        </p>
-                    </li>
-                    <li>
-                        <p>
-                            Bidder Name4
-                            Bid Amount4
-                        </p>
-                    </li>
-                </ul>                
-            </div>
-        </>
-    )
+                ))}
+            </ul>
+        </div>
+    );
 }
 
-export default bidderList;
+export default BidderList;

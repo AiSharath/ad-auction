@@ -16,6 +16,17 @@ const registerBidder = async (req, res, next) => {
   }
 };
 
+const getBidders=async (req,res,next)=>{
+    try{
+        const bidders=await Bidder.find()
+
+        return res.status(200).json(bidders)
+    }catch(error){
+        next(error)
+    }
+}
+
+
 const deleteBidder=async (req,res,next)=>{
     try{
         const{id}=req.params
@@ -56,6 +67,7 @@ const updateBidder=async (req,res,next)=>{
 
 module.exports = { 
     registerBidder,
+    getBidders,
     deleteBidder,
     updateBidder
  };
