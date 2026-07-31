@@ -15,8 +15,10 @@ function BidderList() {
         <div className="list-container">
             <ul className="list">
                 {bidders.map((bidder) => (
-                    <li key={bidder._id}>
-                        <p>{bidder.name}</p>
+                    <li key={bidder._id} className="">
+                        <p>{bidder.name}-${bidder.bidAmount}
+                            <br/>Budget ${bidder.budget}
+                        </p>
                     </li>
                 ))}
             </ul>

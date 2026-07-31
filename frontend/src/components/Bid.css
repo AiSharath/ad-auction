@@ -1,0 +1,35 @@
+.bidding-area {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px 0;
+    background: #0f172a;
+    border-top: 1px solid #334155;
+}
+
+.bidding-area footer {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.bid-field {
+    width: 300px;
+    height: 40px;
+    font-size: 18px;
+    padding: 0 10px;
+    color:white;
+}
+
+.bid-btn {
+    height: 40px;
+    width: 70px;
+    font-size: 18px;
+    color:white;
+}
