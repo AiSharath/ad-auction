@@ -2,7 +2,9 @@ const express=require("express")
 const router=express.Router()
 
 
-const{registerAuction,deleteAuction,updateAuction}=require("../controllers/auctionController.js")
+const{runAuction,registerAuction,deleteAuction,updateAuction}=require("../controllers/auctionController.js")
+
+router.post("/run",runAuction)
 
 router.post("/register",registerAuction)
 
