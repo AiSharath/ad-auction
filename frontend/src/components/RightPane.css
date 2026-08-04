@@ -1,14 +1,15 @@
 .rightpane {
-    position: fixed;
-    top: 16px;
-    right: 16px;
-    bottom: 16px;
-    width: min(340px, calc(100vw - 32px));
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    min-height: 320px;
     overflow: auto;
+    box-sizing: border-box;
 
     color: #e2e8f0;
     background: rgba(15, 23, 42, 0.48);
-    border-left: 1px solid rgba(148, 163, 184, 0.18);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 16px;
     padding: 24px 18px;
 }
 
@@ -104,10 +105,7 @@
 
 @media (max-width: 900px) {
     .rightpane {
-        position: static;
-        width: auto;
-        margin: 16px;
-        border-left: 0;
-        border-top: 1px solid rgba(148, 163, 184, 0.18);
+        max-width: none;
+        margin: 0;
     }
 }

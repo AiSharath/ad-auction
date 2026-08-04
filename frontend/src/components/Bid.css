@@ -11,6 +11,7 @@
     padding: 15px 0;
     background: #0f172a;
     border-top: 1px solid #334155;
+    z-index: 10;
 }
 
 .bidding-area footer {
@@ -24,12 +25,18 @@
     height: 40px;
     font-size: 18px;
     padding: 0 10px;
-    color:white;
+    color: white;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid #475569;
+    border-radius: 4px;
 }
 
 .bid-btn {
     height: 40px;
     width: 70px;
     font-size: 18px;
-    color:white;
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid #64748b;
+    border-radius: 4px;
 }
